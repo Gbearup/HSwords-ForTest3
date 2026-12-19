@@ -108,7 +108,64 @@ const magazine12w6WordsData = [
 
  
 
-    
+    const magazine12w7WordsData = [
+  { "vocab": "capital", "kk": "[`kæpətḷ]", "pos": "n.", "definition": "n. （某活動或領域的）中心；首都、首府", "extension": "【例句】<br>Paris is often called the fashion capital of the world." },
+  { "vocab": "decoration", "kk": "[ˏdɛkə`reʃən]", "pos": "n.", "definition": "n. 裝飾品（可數）；裝飾、裝潢（不可數）", "extension": "【例句】<br>Many homes have bright decorations during Christmas." },
+  { "vocab": "cheerful", "kk": "[`tʃɪrfəl]", "pos": "adj.", "definition": "adj. 令人愉悅的、興高采烈的；歡快的", "extension": "【例句】<br>A cheerful song played on the radio." },
+  { "vocab": "celebration", "kk": "[ˏsɛlə`breʃən]", "pos": "n.", "definition": "n. 慶典、慶祝活動（可數）；慶祝（不可數）", "extension": "【例句】<br>After the team won the game, they had a small celebration." },
+  { "vocab": "colorful", "kk": "[`kʌlɚfəl]", "pos": "adj.", "definition": "adj. 色彩繽紛的；色彩鮮艷的", "extension": "【例句】<br>Scarlett wore a colorful dress to the party." },
+  { "vocab": "lively", "kk": "[`laɪvlɪ]", "pos": "adj.", "definition": "adj. 熱鬧的；充滿活力的；生動的", "extension": "【例句】<br>The café is always lively in the evening." },
+  { "vocab": "architecture", "kk": "[`ɑrkəˏtɛktʃɚ]", "pos": "n.", "definition": "n. 建築風格；建築學", "extension": "【字彙小筆記】<br>僅供參考" },
+  { "vocab": "festive", "kk": "[`fɛstɪv]", "pos": "adj.", "definition": "adj. 有節慶氣氛的", "extension": "【字彙小筆記】<br>僅供參考" },
+  { "vocab": "destination", "kk": "[ˏdɛstə`neʃən]", "pos": "n.", "definition": "n. 目的地", "extension": "【字彙小筆記】<br>常指值得造訪的地方" },
+  { "vocab": "twinkle", "kk": "[`twɪŋkəl]", "pos": "v.", "definition": "v. 閃爍；閃耀", "extension": "【字彙小筆記】<br>文中 twinkling 為現在分詞作形容詞用，指「閃爍的、閃耀的」" },
+  { "vocab": "crowd", "kk": "[kraʊd]", "pos": "v. & n.", "definition": "v. 擠滿、充滿；n. 人群", "extension": "【Info Box】<br>第 16 行 crowd 在此作及物動詞，指「擠滿、充滿」；p. 34 第 5 行的 crowds 作名詞，指「人群」。" },
+  { "vocab": "light up", "kk": "", "pos": "phr. v.", "definition": "phr. v. 變亮、亮起來；照亮……", "extension": "【Info Box】<br>第 28 行片語動詞 light up 在此作不及物用，表示「變亮、亮起來」；也可作及物動詞，表示「照亮……」。" },
+  { "vocab": "entertain", "kk": "[ˏɛntɚ`ten]", "pos": "v.", "definition": "v. 提供樂趣、消遣或娛樂", "extension": "【例句】<br>The street dancers entertained many visitors." },
+  { "vocab": "neighborhood", "kk": "[`nebɚˏhʊd]", "pos": "n.", "definition": "n. 街區、地段；鄰近地區", "extension": "【例句】<br>There are many small shops in this neighborhood." },
+  { "vocab": "rush", "kk": "[rʌʃ]", "pos": "v.", "definition": "v. 匆忙、快速行動；急速行進", "extension": "【例句】<br>Sophie made a mistake because she was rushing." },
+  { "vocab": "attraction", "kk": "[ə`trækʃən]", "pos": "n.", "definition": "n. 景點、具有吸引力的事物", "extension": "【例句】<br>The museum is a great attraction for families." },
+  { "vocab": "wander", "kk": "[`wɑndɚ]", "pos": "v.", "definition": "v. 閒逛、漫步；遊蕩", "extension": "【例句】<br>Seth spent the afternoon wandering by the river." },
+  { "vocab": "plenty", "kk": "[`plɛntɪ]", "pos": "pron.", "definition": "pron. 大量；充足", "extension": "【用法】<br>常用 plenty of N. 表示「大量、充足的……」，可接複數可數名詞或不可數名詞<br>【例句】<br>Delilah brought plenty of food for everyone." },
+  { "vocab": "canal", "kk": "[kə`næl]", "pos": "n.", "definition": "n. 運河；水道", "extension": "【字彙小筆記】<br>僅供參考" },
+  { "vocab": "storybook", "kk": "[`stɔrɪˏbʊk]", "pos": "n.", "definition": "n. 故事書；童書", "extension": "【字彙小筆記】<br>僅供參考" },
+  { "vocab": "in the distance", "kk": "", "pos": "phr.", "definition": "phr. 在遠處；在遠方", "extension": "【Info Box】<br>第 12 行 in the distance 指「在遠處；在遠方」。" },
+  { "vocab": "half-timbered", "kk": "", "pos": "adj.", "definition": "adj. 半木構造的", "extension": "【Info Box】<br>第 15 行複合形容詞，是一種傳統房屋的建造方式。這類建築以木材構成主要結構，木構架之間則填入磚塊、石頭或泥土等材料，並讓木構架露在牆面上。" },
+  { "vocab": "catch sb's eye", "kk": "", "pos": "phr.", "definition": "phr. 引起某人的注意；吸引某人的目光", "extension": "【Info Box】<br>第 21 行 catch sb's eye 表示「引起某人的注意；吸引某人的目光」。" },
+
+
+// 第 8-9 單元 (IMG_4188, IMG_4189, IMG_4190, IMG_4192, IMG_4193)
+
+  { "vocab": "aircraft", "kk": "[`ɛrˏkræft]", "pos": "n.", "definition": "n. 飛行器；飛機", "extension": "【例句】<br>A small aircraft landed safely at the airport." },
+  { "vocab": "experiment", "kk": "[ɪk`spɛrəmənt]", "pos": "n.", "definition": "n. 實驗、試驗", "extension": "【例句】<br>Tom tried a simple experiment with ice." },
+  { "vocab": "effective", "kk": "[ɪ`fɛktɪv]", "pos": "adj.", "definition": "adj. 有效的；產生預期效果的", "extension": "【例句】<br>The new method was simple but effective." },
+  { "vocab": "twist", "kk": "[twɪst]", "pos": "v.", "definition": "v. 扭動、轉動", "extension": "【補充】<br>warp [wɔrp] v. （使）翹曲；（使）變形（第 24 行，文中為動名詞）<br>【例句】<br>Stella twisted the towel to get the water out." },
+  { "vocab": "inaccurate", "kk": "[ɪ`nækjərət]", "pos": "adj.", "definition": "adj. 不準確的；不精確的", "extension": "【字首補充】<br>字首 in- 表示「不；無；相反」<br>【例句】<br>That clock is inaccurate and is five minutes slow." },
+  { "vocab": "fascinate", "kk": "[`fæsəˏnet]", "pos": "v.", "definition": "v. 使著迷；深深吸引", "extension": "【字彙小筆記】<br>文中為分詞構句，fascinated by sb/sth 表示「對……深感興趣的；被……深深吸引的」" },
+  { "vocab": "glide", "kk": "[glaɪd]", "pos": "v.", "definition": "v. 滑翔；滑行、滑動", "extension": "【補充】<br>glider [`glaɪdɚ] n. 滑翔機（第 24 行）" },
+  { "vocab": "cardboard", "kk": "[`kɑrdˏbɔrd]", "pos": "n.", "definition": "n. 硬紙板", "extension": "【字彙小筆記】<br>不可數，常置於名詞前作修飾語" },
+  { "vocab": "lift off", "kk": "", "pos": "phr. v.", "definition": "phr. v. 起飛；升空", "extension": "【Info Box】<br>第 2 行片語動詞 lift off 表示「起飛；升空」；第 26 行的 lift 作名詞，指「升力」。" },
+  { "vocab": "cover", "kk": "", "pos": "v.", "definition": "v. 行經、走過（一段距離）", "extension": "【Info Box】<br>第 5 行 cover 在此指「行經、走過（一段距離）」。" },
+  { "vocab": "tip", "kk": "", "pos": "v.", "definition": "v. 使傾斜；使側傾", "extension": "【Info Box】<br>第 22 行 tip 在此作及物動詞，指「使傾斜；使側傾」。" },
+  { "vocab": "wind tunnel", "kk": "", "pos": "n.", "definition": "n. 風洞", "extension": "【Info Box】<br>第 27 行 wind tunnel 指「風洞」，是一種可控制氣流的實驗設備，用來模擬空氣流經物體時的情況，並研究其空氣動力學特性。" },
+  { "vocab": "drag", "kk": "", "pos": "n.", "definition": "n. 阻力", "extension": "【Info Box】<br>第 3 行 drag 在此作名詞，指「阻力」。" },
+  { "vocab": "lie flat", "kk": "", "pos": "phr.", "definition": "phr. 平趴", "extension": "【Info Box】<br>第 21 行 lay 為 lie（趴；躺；臥）的過去式，lie flat 在此指「平趴」；第 23 行 rose 為 rise（上升）的過去式。" },
+  { "vocab": "remain", "kk": "[rɪ`men]", "pos": "v.", "definition": "v. 持續存在；仍然是、保持", "extension": "【例句】<br>Piper left the room, but her bag remained on the chair." },
+  { "vocab": "mechanic", "kk": "[mə`kænɪk]", "pos": "n.", "definition": "n. 技師；修理技工", "extension": "【例句】<br>The bike mechanic fixed the broken wheel." },
+  { "vocab": "spin", "kk": "[spɪn]", "pos": "v.", "definition": "v. （使）快速旋轉", "extension": "【動詞三態】<br>spin-spun-spun<br>【例句】<br>The ball spun while flying through the air." },
+  { "vocab": "roar", "kk": "[rɔr]", "pos": "v.", "definition": "v. （引擎、風等）發出轟鳴響；吼叫；咆哮", "extension": "【例句】<br>The machine roared as it started to move." },
+  { "vocab": "freezing", "kk": "[`frizɪŋ]", "pos": "adj.", "definition": "adj. 極冷的；冰冷的", "extension": "【例句】<br>The lake was covered with ice after a freezing night." },
+  { "vocab": "upward", "kk": "[`ʌpwɚd]", "pos": "adv.", "definition": "adv. 向上；朝上", "extension": "【字彙小筆記】<br>僅供參考" },
+  { "vocab": "movable", "kk": "[`muvəbəl]", "pos": "adj.", "definition": "adj. 可移動的；活動的", "extension": "【字尾補充】<br>字尾 -able 表示「可……的」" },
+  { "vocab": "cockpit", "kk": "[`kɑkˏpɪt]", "pos": "n.", "definition": "n. 駕駛艙", "extension": "【飛機部位小辭典】<br>飛機部位名稱" },
+  { "vocab": "propeller", "kk": "[prə`pɛlɚ]", "pos": "n.", "definition": "n. 螺旋槳", "extension": "【飛機部位小辭典】<br>飛機部位名稱" },
+  { "vocab": "rudder", "kk": "[`rʌdɚ]", "pos": "n.", "definition": "n. 方向舵", "extension": "【飛機部位小辭典】<br>飛機部位名稱" },
+  { "vocab": "wingtip", "kk": "[`wɪŋˏtɪp]", "pos": "n.", "definition": "n. 翼尖、翼梢", "extension": "【飛機部位小辭典】<br>飛機部位名稱" },
+  { "vocab": "aluminum", "kk": "[ə`lumənəm]", "pos": "n.", "definition": "n. 鋁", "extension": "【小辭典】<br>僅供參考" },
+  { "vocab": "interactive", "kk": "[ˏɪntɚ`æktɪv]", "pos": "adj.", "definition": "adj. 互動的", "extension": "【小辭典】<br>僅供參考" },
+  { "vocab": "steer", "kk": "[stɪr]", "pos": "v.", "definition": "v. 操控方向；駕駛（交通工具）", "extension": "【小辭典】<br>僅供參考" },
+  { "vocab": "simulator", "kk": "[`sɪmjəˏletɚ]", "pos": "n.", "definition": "n. 模擬器", "extension": "【小辭典】<br>僅供參考" }
+];
 
 
 // ==================== 總測驗合併陣列 ====================
@@ -118,8 +175,8 @@ const allData = [
     ...magazine12w3WordsData,
     ...magazine12w4WordsData,
     ...magazine12w5WordsData,
-    ...magazine12w6WordsData
-    // ...magazine12w7WordsData,
+    ...magazine12w6WordsData,
+    ...magazine12w7WordsData
     // ...magazine12w8WordsData,
     // ...magazine12w9WordsData,
     // ...magazine12w10WordsData,

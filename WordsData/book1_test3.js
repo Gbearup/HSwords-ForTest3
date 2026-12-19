@@ -362,6 +362,120 @@ const lesson7Data = [
 ];
 
 
+const lesson8Data = [
+    { vocab: "familiar", kk: "[fə`mɪljɚ]", pos: "adj.", definition: "熟悉的", extension: "【例句】<br>• Japanese cartoon characters such as Doraemon, Pikachu, and Totoro are familiar to kids all over the world.<br>（日本的卡通人物，例如哆啦A夢、皮卡丘和龍貓，是世界各地的孩子都熟悉的。）" },
+    { vocab: "urge", kk: "[ɝdʒ]", pos: "n. [C] & vt.", definition: "衝動 & 催促", extension: "【例句】<br>• Jason had an urge to change his daily routine, so he went swimming after work instead of going straight home.<br>（傑森有股改變日常作息的衝動，所以他下班後去游泳，而不是直接回家。）<br>• Many people were urging the country's leaders to do a better job of helping the homeless.<br>（許多人催促國家領導人更妥善地幫助無家可歸的人。）" },
+    { vocab: "strategy", kk: "[`strætədʒɪ]", pos: "n. [C]", definition: "策略", extension: "【例句】<br>• The salesman's strategy for closing a deal is to describe the features that make his products better than other companies'.<br>（這位業務員成交的策略，是描述讓他的產品優於其他公司的特色。）" },
+    { vocab: "visible", kk: "[`vɪzəbl]", pos: "adj.", definition: "看得見的", extension: "【例句】<br>• In the sky there are 9,096 stars that are visible to the naked eye.<br>（天空中共有 9,096 顆肉眼看得見的星星。）" },
+    { vocab: "purchase", kk: "[`pɝtʃəs]", pos: "vt. & n. [C]", definition: "購買", extension: "【例句】<br>• Many people like to purchase goods inside international airports because they don't need to pay taxes.<br>（許多人喜歡在國際機場內購買商品，因為不用付稅。）<br>• It is the café's policy that each customer must make a purchase of at least one food or drink item.<br>（這家咖啡廳的規定是每位顧客必須至少購買一樣食物或飲料。）" },
+    { vocab: "profitable", kk: "[`prɑfɪtəbl]", pos: "adj.", definition: "有利潤的", extension: "【例句】<br>• The locals that live near this harbor have opened several highly profitable seafood restaurants.<br>（住在這個港口附近的居民開了幾間非常賺錢的海鮮餐廳。）" },
+    { vocab: "profit", kk: "[`prɑfɪt]", pos: "vi. & n. [C]", definition: "獲得好處 & 利潤", extension: "【例句】<br>• The students really profited from the teacher's story because they had a good laugh and learned something new.<br>（學生們真的從老師的故事中獲益良多，因為他們開懷大笑又學到了新東西。）<br>• The couple hope to make a profit by selling their house for much more than they paid for it last year.<br>（這對夫婦希望以遠高於去年買入的價格賣掉房子來賺取利潤。）" },
+    { vocab: "similarity", kk: "[ˌsɪmə`lærətɪ]", pos: "n. [U, C]", definition: "相似性；相似處", extension: "【例句】<br>• When Blake traveled to foreign countries, he noticed the similarity of all people rather than what made them different.<br>（布萊克到國外旅行時，他注意到的是全人類的相似之處，而不是讓彼此不同的地方。）<br>• One of the similarities between Austria and Germany is that the official language of both countries is German.<br>（奧地利和德國的相似之處之一，是兩國的官方語言都是德語。）" },
+    { vocab: "similarly", kk: "[`sɪməlɚlɪ]", pos: "adv.", definition: "同樣地；相似地", extension: "【例句】<br>• Many Arctic birds fly south when winter approaches. Similarly, monarch butterflies fly to warmer places during the cold season.<br>（許多北極鳥類在冬天來臨時會往南飛。同樣地，帝王斑蝶在寒冷季節也會飛往較溫暖的地方。）" },
+    { vocab: "similar", kk: "[`sɪməlɚ]", pos: "adj.", definition: "相似的", extension: "【例句】<br>• These two kinds of fish are similar in appearance but taste quite different.<br>（這兩種魚外觀相似，但吃起來味道很不一樣。）" },
+    { vocab: "aim", kk: "[em]", pos: "vt. & n. [C]", definition: "針對；對象是 & 目的；目標", extension: "【例句】<br>• This picture book is aimed primarily at children under the age of five.<br>（這本繪本的對象主要是五歲以下的兒童。）<br>• The actress likes to watch videos of her performances with the aim of improving her acting skills.<br>（這位女演員喜歡看自己的表演影片，目的是提升演技。）" },
+    { vocab: "impulse", kk: "[`ɪmpʌls]", pos: "n. [U, C]", definition: "衝動", extension: "【例句】<br>• Kate bought an expensive pair of shoes on impulse but later realized she didn't need them.<br>（凱特一時衝動買了一雙昂貴的鞋子，但後來才發現自己並不需要。）<br>• The boy had an impulse to start laughing in the middle of the teacher's lesson, but he managed to control it.<br>（這男孩在老師上課上到一半時有一股想大笑的衝動，但他設法忍住了。）" },
+    { vocab: "display", kk: "[dɪ`sple]", pos: "vt. & n. [U, C]", definition: "展示；陳列 & 展覽；陳列", extension: "【例句】<br>• The scooter shop displays some of its most popular models on the front sidewalk to attract potential buyers.<br>（這家機車行將幾款最受歡迎的車型展示在門前的人行道上，以吸引潛在買家。）<br>• Some of Picasso's less famous works will be on display at the Museum of Modern Art this spring.<br>（畢卡索一些較不為人知的作品將於今年春天在現代藝術博物館展出。）<br>• A trade fair allows a company to present a public display of the products it hopes to sell.<br>（商展能讓公司公開展示其希望銷售的產品。）" },
+    { vocab: "offer", kk: "[`ɔfɚ]", pos: "n. [C] & vt.", definition: "特價 & 提供", extension: "【例句】<br>• The buy-two-get-one-free offer on all baked items at this bakery will only last until October 31.<br>（這家烘焙坊所有烘焙商品買二送一的優惠活動只持續到十月三十一日。）<br>• The coach offered the best words of encouragement he could think of to each member of the team.<br>（教練對隊上的每一位成員說了他所能想到最棒的鼓勵話語。）" },
+    { vocab: "customer", kk: "[`kʌstəmɚ]", pos: "n. [C]", definition: "顧客；客戶", extension: "【例句】<br>• Mrs. Stewart is used to dealing with angry people because she handles all the customer complaints for a large store.<br>（史都華太太習慣處理生氣的民眾，因為她負責處理一間大型商店的所有客訴。）" },
+    { vocab: "advantage", kk: "[əd`væntɪdʒ]", pos: "n. [U, C]", definition: "優勢；有利條件", extension: "【例句】<br>• It would be to the company's advantage to promote their new product because the public is not familiar with it.<br>（推廣新產品對公司會很有利，因為大眾對它還不熟悉。）<br>• Jason's height gave him an advantage in the high jump competition.<br>（傑森的身高讓他在跳高比賽中佔有優勢。）" },
+    { vocab: "eventually", kk: "[ɪ`vɛntʃuəlɪ]", pos: "adv.", definition: "最後", extension: "【例句】<br>• Raymond failed the GEPT the first time, but he tried again and eventually got an excellent score.<br>（雷蒙第一次考全民英檢沒過，但他再次嘗試，最後獲得了優異的成績。）" },
+    { vocab: "eventual", kk: "[ɪ`vɛntʃuəl]", pos: "adj.", definition: "最後的", extension: "【例句】<br>• Good training and a positive attitude led to Nicole's eventual success as a designer.<br>（良好的訓練與積極的態度，造就了妮可最後成為一名成功的設計師。）" },
+    { vocab: "trap", kk: "[træp]", pos: "n. [C] & vt.", definition: "圈套 & 困住", extension: "【例句】<br>• When the boy acted like he was crying, the mother fell into his trap and bought the cookies for him.<br>（當這男孩假裝哭泣時，媽媽中了他的圈套，買了餅乾給他。）<br>• A tree that fell in front of the main door trapped the people inside the burning building until help arrived.<br>（一棵倒在大門前的樹將人們困在燃燒的大樓裡，直到救援抵達。）" },
+    { vocab: "aware", kk: "[ə`wɛr]", pos: "adj.", definition: "知道；意識到", extension: "【例句】<br>• None of the students was aware that their teacher was actually a famous author.<br>（沒有一個學生知道他們的老師其實是一位著名作家。）" },
+    { vocab: "awareness", kk: "[ə`wɛrnɪs]", pos: "n. [U], sing.", definition: "意識；認識", extension: "【例句】<br>• The main aim of World AIDS Day is to raise our awareness of AIDS.<br>（世界愛滋病日的主要目的是提高我們對愛滋病的認識。）<br>• Although there is a growing environmental awareness in the world, many people continue to ruin the planet out of selfishness.<br>（儘管全球的環保意識日益增強，許多人仍出於自私而繼續破壞地球。）" },
+    { vocab: "clever", kk: "[`klɛvɚ]", pos: "adj.", definition: "聰明的", extension: "【例句】<br>• The teacher was really impressed with the students' clever ideas in their reports.<br>（老師對學生們在報告中提出的聰明點子印象非常深刻。）" },
+    { vocab: "be likely to", kk: "", pos: "phr.", definition: "有可能會", extension: "【例句】<br>• The home team is likely to beat the visiting team with the support of all their fans.<br>（在所有球迷的支持下，主隊有可能會擊敗客隊。）" },
+    { vocab: "within (...) reach", kk: "", pos: "prep. phr.", definition: "在（……）伸手可及的範圍內", extension: "【例句】<br>• Parents should never leave scissors or other dangerous items within arm's reach of their young children.<br>（父母絕不應將剪刀或其他危險物品放在幼童伸手可及的範圍內。）" },
+    { vocab: "line up", kk: "", pos: "v. phr.", definition: "排隊", extension: "【例句】<br>• The announcement reminded passengers to line up before they boarded the plane.<br>（廣播提醒乘客在登機前先排隊。）" },
+    { vocab: "take advantage of", kk: "", pos: "v. phr.", definition: "利用", extension: "【例句】<br>• Some people took advantage of Eva's kindness by asking her too many favors.<br>（有些人利用伊娃的善良，要求她幫太多忙。）" },
+    { vocab: "set up", kk: "", pos: "v. phr.", definition: "設立；設置", extension: "【例句】<br>• When it started to rain, the campers set up their tent immediately.<br>（開始下雨時，露營者立刻搭起帳篷。）" },
+    { vocab: "start off", kk: "", pos: "v. phr.", definition: "開始", extension: "【例句】<br>• Mia and Noah started off their journey in France, then traveled across Europe, and eventually returned home safe and sound to England.<br>（米亞和諾亞從法國開始他們的旅程，接著遊歷歐洲各地，最後平安無事地回到英國的家。）" },
+    { vocab: "invitingly", kk: "[ɪn`vaɪtɪŋlɪ]", pos: "adv.", definition: "誘人地", extension: "【字彙辨識】" },
+    { vocab: "goody", kk: "[`ɡʊdɪ]", pos: "n. [C], usually pl.", definition: "糖果；好吃的東西", extension: "【字彙辨識】" },
+    { vocab: "eye level", kk: "[`aɪ ˌlɛvl]", pos: "n. [U]", definition: "視線高度", extension: "【字彙辨識】" },
+    { vocab: "eye-catching", kk: "[`aɪˌkætʃɪŋ]", pos: "adj.", definition: "引人注目的", extension: "【字彙辨識】" },
+    { vocab: "cash register", kk: "[`kæʃ ˌrɛdʒɪstɚ]", pos: "n. [C]", definition: "收銀機", extension: "【字彙辨識】" },
+    { vocab: "seating", kk: "[`sitɪŋ]", pos: "n. [U]", definition: "座位", extension: "【字彙辨識】" },
+    { vocab: "beverage", kk: "[`bɛvərɪdʒ]", pos: "n. [C]", definition: "飲料", extension: "【字彙辨識】" }
+
+];
+
+
+const lesson9Data = [
+    { vocab: "detailed", kk: "[`diteld]", pos: "adj.", definition: "詳細的；細緻的", extension: "【例句】<br>• The art college students were asked to write a detailed description of their favorite work of art.<br>（這群藝術學院的學生被要求寫下他們最喜愛的藝術作品的詳細描述。）" },
+    { vocab: "detail", kk: "[`ditel]", pos: "n. [C, U]", definition: "細節", extension: "【例句】<br>• Zushi Temple in Sanxia, New Taipei City is famous for the details on its walls and roofs.<br>（新北市三峽的祖師廟以其牆壁和屋頂上的細節聞名。）<br>• The weather expert explained in detail why he expected the next day to be very cool.<br>（氣象專家詳細解釋了他為什麼預期隔天會非常涼爽。）" },
+    { vocab: "mess", kk: "[mɛs]", pos: "n. sing.", definition: "凌亂；髒亂", extension: "【例句】<br>• A week after the typhoon left the country, many areas were in a mess.<br>（颱風離開該國一週後，許多地區仍一片凌亂。）" },
+    { vocab: "messy", kk: "[`mɛsɪ]", pos: "adj.", definition: "凌亂的；髒亂的", extension: "【例句】<br>• The teacher refused to accept Brian's report because his handwriting was too messy.<br>（老師拒絕接受布萊恩的報告，因為他的字跡太潦草了。）" },
+    { vocab: "express", kk: "[ɪk`sprɛs]", pos: "vt.", definition: "表達", extension: "【例句】<br>• Lady Gaga uses music to express her view that people are different but equal.<br>（女神卡卡用音樂表達她的觀點：人們雖然不同，但是平等。）" },
+    { vocab: "expression", kk: "[ɪk`sprɛʃən]", pos: "n. [U, C]", definition: "表達", extension: "【例句】<br>• Freedom of expression means that we can say anything, but this should not include words that harm others.<br>（言論自由意味著我們可以說任何話，但這不應包含傷害他人的言詞。）<br>• David wrote a poem as an expression of his love for his mother on her birthday.<br>（大衛在母親生日時寫了一首詩，以表達他對母親的愛。）" },
+    { vocab: "opinion", kk: "[ə`pɪnjən]", pos: "n. [C]", definition: "想法；意見", extension: "【例句】<br>• In Cassandra's opinion, borrowing books from the library is smarter than buying them because we usually only read them once.<br>（在卡珊德拉看來，從圖書館借書比買書更聰明，因為我們通常只看一次。）" },
+    { vocab: "contrast", kk: "[kən`træst]", pos: "vt.", definition: "對比；對照", extension: "【例句】<br>• The video contrasted a picture of a heavy smoker's lungs with that of a non-smoker's to discourage people from smoking.<br>（這段影片將老菸槍的肺部照片與非吸菸者的做對比，以勸阻人們吸菸。）" },
+    { vocab: "contrast", kk: "[`kɑnˌtræst]", pos: "n. [C, U]", definition: "對比；對照", extension: "【例句】<br>• There are many contrasts between my two favorite movies; one is a light musical and the other is a serious drama.<br>（我最喜歡的兩部電影之間有許多對比；一部是輕鬆的音樂劇，另一部是嚴肅的戲劇。）<br>• In contrast with regular scooters, which use gasoline, Gogoro scooters run on electricity, so they are environmentally friendly.<br>（與使用汽油的一般機車相比，Gogoro 電動機車靠電力驅動，因此非常環保。）" },
+    { vocab: "horror", kk: "[`hɔrɚ]", pos: "n. [U]", definition: "可怕；恐怖；恐懼", extension: "【例句】<br>• It's difficult for most of us to imagine the horror of war because we haven't experienced it ourselves.<br>（我們大多數人很難想像戰爭的恐怖，因為我們自己沒有經歷過。）<br>• The kids watched in horror as the lions tore the deer to pieces on a wildlife TV show.<br>（孩子們驚恐地看著野生動物電視節目中獅子將鹿撕成碎片。）" },
+    { vocab: "horrible", kk: "[`hɔrəbl]", pos: "adj.", definition: "可怕的；令人害怕的", extension: "【例句】<br>• The whole world was shocked by the horrible news that the World Trade Center in New York was under attack.<br>（紐約世貿中心遭受攻擊的可怕消息震驚了全世界。）" },
+    { vocab: "horrify", kk: "[`hɔrəˌfaɪ]", pos: "vt.", definition: "使人恐懼；驚嚇", extension: "【例句】<br>• It horrified Orlando to find out how much garbage is floating around in the ocean.<br>（發現海裡漂浮著那麼多垃圾，這讓奧蘭多感到驚駭。）" },
+    { vocab: "innocence", kk: "[`ɪnəsns]", pos: "n. [U]", definition: "無辜；純真", extension: "【例句】<br>• The salesman was good at getting customers to buy his products because he had a look of innocence.<br>（這位業務員很擅長讓顧客買他的產品，因為他看起來一臉無辜／純真。）" },
+    { vocab: "innocent", kk: "[`ɪnəsnt]", pos: "adj.", definition: "無辜的；純真的", extension: "【例句】<br>• The young travelers were so innocent that they didn't realize they needed to lock their hotel room.<br>（這些年輕的旅客太單純了，沒有意識到他們需要鎖上飯店房間。）" },
+    { vocab: "violence", kk: "[`vaɪələns]", pos: "n. [U]", definition: "暴力", extension: "【例句】<br>• Most people would agree that the use of violence against children is not right in any situation.<br>（大多數人都會同意，在任何情況下對兒童使用暴力都是不對的。）" },
+    { vocab: "violent", kk: "[`vaɪələnt]", pos: "adj.", definition: "暴力的", extension: "【例句】<br>• The football player was removed from the game due to his repeated violent behavior on the field.<br>（這名美式足球員因為在球場上一再出現暴力行為而被驅逐出場。）" },
+    { vocab: "visual", kk: "[`vɪʒuəl]", pos: "adj.", definition: "視覺的", extension: "【例句】<br>• Debra loves all kinds of visual arts, including pottery, paintings, drawings, and films.<br>（黛布拉喜歡各種視覺藝術，包括陶藝、油畫、素描和電影。）" },
+    { vocab: "pollution", kk: "[pə`luʃən]", pos: "n. [U]", definition: "汙染", extension: "【例句】<br>• This machine can check the level of air pollution in your apartment and help reduce it.<br>（這台機器可以檢測你公寓裡的空氣汙染程度並幫助減少汙染。）" },
+    { vocab: "pollute", kk: "[pə`lut]", pos: "vt.", definition: "汙染", extension: "【例句】<br>• The seaside factory was polluting the ocean with poisonous chemicals.<br>（這家海邊的工廠正用有毒化學物質汙染海洋。）" },
+    { vocab: "permission", kk: "[pɚ`mɪʃən]", pos: "n. [U]", definition: "許可；准許", extension: "【例句】<br>• Excuse me, sir. You need to get special permission for the video camera in the museum.<br>（不好意思，先生。您在博物館裡使用攝影機需要獲得特別許可。）" },
+    { vocab: "permit", kk: "[pɚ`mɪt]", pos: "vt.", definition: "許可；准許", extension: "【例句】<br>• When the seat belt signs are on, passengers on the airplane are not permitted to stand up.<br>（當安全帶指示燈亮起時，飛機上的乘客不准站起來。）" },
+    { vocab: "effort", kk: "[`ɛfɚt]", pos: "n. [U, C]", definition: "努力", extension: "【例句】<br>• Cassandra put a lot of effort into her science project and her teacher praised it in the end.<br>（卡珊德拉在她的科學專題上投入了許多努力，老師最後也讚揚了她。）<br>• The father made an effort to get home in time for dinner, but he was still late.<br>（這位父親努力想準時回家吃晚餐，但還是遲到了。）" },
+    { vocab: "community", kk: "[kə`mjunətɪ]", pos: "n. [C]", definition: "社區", extension: "【例句】<br>• Leaders of various local communities are meeting today to express their ideas about how to clean up their streets.<br>（各地方社區的領袖今天正在開會，表達他們對如何清理街道的想法。）" },
+    { vocab: "associate", kk: "[ə`soʃɪˌet]", pos: "vt.", definition: "聯想", extension: "【例句】<br>• Most people in Taiwan associate Beethoven's \"For Elise\" with the coming of the garbage truck.<br>（台灣大多數人會將貝多芬的〈給愛麗絲〉與垃圾車的到來聯想在一起。）" },
+    { vocab: "association", kk: "[əˌsosɪ`eʃən]", pos: "n. [C]", definition: "聯想", extension: "【例句】<br>• In order to read, a person must be able to make an association between letters and the sounds they represent.<br>（為了能夠閱讀，一個人必須能將字母與其所代表的發音聯想起來。）" },
+    { vocab: "criminal", kk: "[`krɪmənl]", pos: "adj. & n. [C]", definition: "犯罪的 & 罪犯", extension: "【例句】<br>• Studies show that better education can lead to a drop in criminal behavior.<br>（研究顯示，更好的教育能使犯罪行為減少。）<br>• The police are searching the community for a criminal who just beat up two people for no reason.<br>（警方正在社區內搜捕一名剛無故毆打兩人的罪犯。）" },
+    { vocab: "crime", kk: "[kraɪm]", pos: "n. [U, C]", definition: "犯罪行為", extension: "【例句】<br>• Taiwan has one of the lowest rates of violent crime in the world.<br>（台灣擁有全世界最低的暴力犯罪率之一。）<br>• If you commit a crime, you may have trouble getting a passport in the future.<br>（如果你犯了罪，未來在申請護照時可能會遇到麻煩。）" },
+    { vocab: "destructive", kk: "[dɪ`strʌktɪv]", pos: "adj.", definition: "破壞性的；毀滅性的", extension: "【例句】<br>• It is hard for most people to imagine the destructive power of modern bombs.<br>（大多數人很難想像現代炸彈的破壞力。）" },
+    { vocab: "destroy", kk: "[dɪ`strɔɪ]", pos: "vt.", definition: "破壞；毀滅", extension: "【例句】<br>• The strong winds completely destroyed the wooden fence around the farmer's land.<br>（強風完全摧毀了農夫土地周圍的木造圍籬。）" },
+    { vocab: "destruction", kk: "[dɪ`strʌkʃən]", pos: "n. [U]", definition: "破壞；毀滅", extension: "【例句】<br>• According to this report, air pollution could result in the destruction of many ancient pieces of art someday.<br>（根據這份報告，空氣汙染有朝一日可能會導致許多古代藝術品的毀滅。）" },
+    { vocab: "come in", kk: "", pos: "v. phr.", definition: "具有（形狀、尺寸等）", extension: "【例句】<br>• The T-shirt you are trying on right now also comes in white, black, and navy blue.<br>（你現在正在試穿的這件 T 恤也有白色、黑色和海軍藍。）" },
+    { vocab: "stand for", kk: "", pos: "v. phr.", definition: "代表", extension: "【例句】<br>• In the term WHO, W stands for \"World,\" H stands for \"Health,\" and O stands for \"Organization.\"<br>（在 WHO 這個詞中，W 代表「世界」，H 代表「衛生」，O 代表「組織」。）" },
+    { vocab: "nothing but", kk: "", pos: "phr.", definition: "只不過是；僅僅", extension: "【例句】<br>• Mr. Rogers wants to have nothing but happiness and a lot of quality time with his family.<br>（羅傑斯先生只想要快樂以及與家人共度許多美好的時光。）" },
+    { vocab: "get rid of", kk: "", pos: "v. phr.", definition: "去除；擺脫", extension: "【例句】<br>• Betsy asked her husband to get rid of all the disgusting rotten food in the refrigerator.<br>（貝琪要求她的丈夫清掉冰箱裡所有令人作嘔的腐爛食物。）" },
+    { vocab: "when it comes to...", kk: "", pos: "phr.", definition: "當談到……時", extension: "【例句】<br>• When it comes to decorating the Christmas tree, many families like to put a star or angel on top at the end.<br>（當談到裝飾聖誕樹時，許多家庭喜歡最後在樹頂放一顆星星或天使。）" },
+    { vocab: "graffiti", kk: "[ɡræ`fitɪ]", pos: "n. [U]", definition: "塗鴉（為集合名詞，亦可為複數名詞）", extension: "【字彙辨識】" },
+    { vocab: "spray-paint", kk: "[spre pent]", pos: "vt.", definition: "噴漆", extension: "【字彙辨識】" },
+    { vocab: "scribble", kk: "[`skrɪbl]", pos: "vt. vi.", definition: "亂畫；潦草地寫", extension: "【字彙辨識】" },
+    { vocab: "sketch", kk: "[skɛtʃ]", pos: "n. [C]", definition: "素描；速寫", extension: "【字彙辨識】" },
+    { vocab: "outline", kk: "[`aʊtˌlaɪn]", pos: "n. [C]", definition: "輪廓", extension: "【字彙辨識】" },
+    { vocab: "Banksy", kk: "[`bæŋksɪ]", pos: "n.", definition: "班克斯（英國塗鴉藝術家）", extension: "【字彙辨識】" },
+    { vocab: "tagging", kk: "[`tæɡɪŋ]", pos: "n. [U]", definition: "用塗鴉留下名字或某個表明身分的圖形", extension: "【字彙辨識】" },
+    { vocab: "Los Angeles", kk: "[lɔs `ændʒələs]", pos: "n.", definition: "洛杉磯（位於美國加利福尼亞州，為美國第二大都市）", extension: "【字彙辨識】" },
+    { vocab: "square", kk: "[skwɛr]", pos: "adj.", definition: "（表示面積單位）平方的", extension: "【字彙辨識】" }
+];
+
+const review3Data = [
+    { vocab: "director", kk: "[də`rɛktɚ]", pos: "n. [C]", definition: "導演", extension: "" },
+    { vocab: "documentary", kk: "[ˌdɑkjə`mɛntərɪ]", pos: "n. [C]", definition: "紀錄片", extension: "" },
+    { vocab: "industry", kk: "[`ɪndəstrɪ]", pos: "n. [C]", definition: "產業", extension: "" },
+    { vocab: "photographer", kk: "[fə`tɑɡrəfɚ]", pos: "n. [C]", definition: "攝影師", extension: "" },
+    { vocab: "capture", kk: "[`kæptʃɚ]", pos: "vt.", definition: "拍攝", extension: "" },
+    { vocab: "proof", kk: "[pruf]", pos: "n. [U]", definition: "證據", extension: "" },
+    { vocab: "damage", kk: "[`dæmɪdʒ]", pos: "n. [U]", definition: "損害；傷害", extension: "" },
+    { vocab: "effect", kk: "[ɪ`fɛkt]", pos: "n. [C]", definition: "影響", extension: "" },
+    { vocab: "conservation", kk: "[ˌkɑnsɚ`veʃən]", pos: "n. [U]", definition: "保護", extension: "" },
+    { vocab: "record", kk: "[rɪ`kɔrd]", pos: "vt.", definition: "記錄", extension: "" },
+    { vocab: "disaster", kk: "[dɪz`æstɚ]", pos: "n. [C]", definition: "災難", extension: "" },
+    { vocab: "bury", kk: "[`bɛrɪ]", pos: "vt.", definition: "掩埋", extension: "" },
+    { vocab: "shed", kk: "[ʃɛd]", pos: "vt.", definition: "流下", extension: "" },
+    { vocab: "prevent", kk: "[prɪ`vɛnt]", pos: "vt.", definition: "預防；阻止", extension: "" },
+    { vocab: "tragedy", kk: "[`trædʒədɪ]", pos: "n. [C]", definition: "悲劇", extension: "" },
+    { vocab: "masterpiece", kk: "[`mæstɚˌpis]", pos: "n. [C]", definition: "傑作", extension: "" },
+    { vocab: "scenery", kk: "[`sinərɪ]", pos: "n. [U]", definition: "風景；景色", extension: "" },
+    { vocab: "impact", kk: "[`ɪmpækt]", pos: "n. usually sing.", definition: "影響", extension: "" },
+    { vocab: "grateful", kk: "[`ɡretfəl]", pos: "adj.", definition: "感激的", extension: "" },
+    { vocab: "start out", kk: "", pos: "phr.", definition: "開始", extension: "" },
+    { vocab: "no longer", kk: "", pos: "phr.", definition: "不再", extension: "" },
+    { vocab: "on the contrary", kk: "", pos: "phr.", definition: "相反地", extension: "" },
+    { vocab: "tear at one's heart", kk: "", pos: "phr.", definition: "使某人傷心欲絕", extension: "" },
+    { vocab: "pay off", kk: "", pos: "phr.", definition: "得到回報", extension: "" }
+];
+
 
 
         // 總測驗資料（自動合併 1~3 課與 Review 1）
@@ -375,7 +489,7 @@ const lesson7Data = [
             // ...lesson6Data,
             // ...review2Data
             ...lesson7Data,
-            // ...lesson8Data,
-            // ...lesson9Data,
-            // ...review3Data
+            ...lesson8Data,
+            ...lesson9Data,
+            ...review3Data
         ];
